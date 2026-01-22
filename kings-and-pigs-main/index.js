@@ -174,7 +174,7 @@ const keys = {
 }
 
 const overlay = {
-  opacity: 0,
+  opacity: 0.4,
 }
 
 function animate() {
@@ -195,7 +195,7 @@ function animate() {
 
   c.save()
   c.globalAlpha = overlay.opacity
-  c.fillStyle = 'black'
+  c.fillStyle = 'darkblue'
   c.fillRect(0, 0, canvas.width, canvas.height)
   c.restore()
 }
